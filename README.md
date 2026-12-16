@@ -6,7 +6,7 @@
   <a href="#interests">Interests</a> · <a href="#technologies--tools">Tools</a> · <a href="#the-catalogue">Projects</a> · <a href="#archive-activity">Activity</a>
 </p>
 
-> *“Everyone is the son of his works.”* — Miguel de Cervantes, **Don Quixote**, Part I, Chapter IV.
+> *“Every man is the son of his works.”* — Miguel de Cervantes, **Don Quixote**, Part I, Chapter IV.
 
 A collection of personal pursuits, collaborative works, commissioned or required projects, and things learned along the way.
 
